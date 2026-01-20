@@ -1,0 +1,254 @@
+/* Nexskill Admission Form CSS */
+/* Background: Red Theme */
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f0f0; /* Red background */
+    color: #777676;
+    line-height: 1.6;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Header and Logo Styles */
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    background-color: #100cdf6b;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(243, 240, 240, 0.637);
+}
+
+.logo-container img {
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-right: 20px;
+    box-shadow: 0 4px 8px rgba(223, 18, 18, 0.493);
+}
+
+.logo-container h1 {
+    font-size: 2.5rem;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(19, 14, 63, 0.3);
+    letter-spacing: 1px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #b60808be;
+    margin: 15px 0 10px 0;
+}
+
+h1 {
+    font-size: 2.2rem;
+    border-bottom: 3px solid #910a0a9c;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-top: 25px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: #444;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Horizontal Rules */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, #c62828, #ff8a80, #c62828);
+    margin: 25px 0;
+}
+
+/* Form Container */
+form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(199, 40, 40, 0.1);
+    margin: 20px 0;
+    border-left: 5px solid #c62828;
+}
+
+/* Form Input Fields */
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: all 0.3s;
+    background-color: #f9f9f9;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+select:focus {
+    border-color: #c62828;
+    outline: none;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(198, 40, 40, 0.1);
+}
+
+input[type="text"]::placeholder,
+input[type="number"]::placeholder {
+    color: #888;
+}
+
+/* Radio Buttons and Checkboxes */
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+    accent-color: #c62828;
+}
+
+/* Lists Styling */
+ol, ul {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+ol li, ul li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+ol li p, ul li p {
+    display: inline;
+}
+
+/* Agreement List Items */
+ul li {
+    background-color: #302b2b;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    border-left: 4px solid #3d1794;
+    list-style-position: inside;
+}
+
+ul li:nth-child(even) {
+    background-color: #111010;
+}
+
+/* Submit Button */
+button[type="Submit"] {
+    background-color: #7809f746;
+    color: rgba(134, 28, 28, 0.555);
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: 600;
+    letter-spacing: 1px;
+    display: block;
+    margin: 30px auto;
+    box-shadow: 0 4px 8px rgba(198, 40, 40, 0.3);
+}
+
+button[type="Submit"]:hover {
+    background-color: #b71c1c;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(198, 40, 40, 0.4);
+}
+
+button[type="Submit"]:active {
+    transform: translateY(1px);
+}
+
+/* Required Field Indicators */
+h3::after {
+    content: " *";
+    color: #1b1a1a;
+}
+
+/* Form Section Styling */
+.form-section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #130c7ccb;
+}
+
+.form-section:last-child {
+    border-bottom: none;
+}
+
+/* Specific Styling for Payment Options */
+ol h2 {
+    color: #1a1818;
+    margin-bottom: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .logo-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+    
+    .logo-container img {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    
+    .logo-container h1 {
+        font-size: 1.8rem;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    form {
+        padding: 20px;
+    }
+    
+    button[type="Submit"] {
+        width: 100%;
+        padding: 15px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    body {
+        background-color: rgba(16, 17, 116, 0.014) !important;
+    }
+    
+    button[type="Submit"] {
+        display: none;
+    }
+}
